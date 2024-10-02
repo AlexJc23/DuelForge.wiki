@@ -1,1 +1,1 @@
-Welcome to the DuelForge wiki!
+User Stories - https://github.com/AlexJc23/DuelForge/wiki/User-Stories
