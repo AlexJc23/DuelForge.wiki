@@ -10,4 +10,4 @@ Redux - https://github.com/AlexJc23/DuelForge/wiki/Redux-Store
 
 Routes - https://github.com/AlexJc23/DuelForge/wiki/Routes
 
-Wireframes - coming soon
+Wireframes - https://www.figma.com/design/MIfsbaMa6wT6GKivu4BTwQ/DuelForge?node-id=0-1&t=xJpFd3QZf6moOJKT-1
