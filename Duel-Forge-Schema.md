@@ -1,3 +1,1 @@
-
-<img width="922" alt="DuelForge_Schema" src="https://github.com/user-attachments/assets/d108853c-2526-4d57-b23a-54ad865e77f6">
-
+<img width="944" alt="Screenshot 2024-10-04 at 12 24 20 AM" src="https://github.com/user-attachments/assets/def50113-f8a2-476f-b45a-1ddb65cdacc7">
