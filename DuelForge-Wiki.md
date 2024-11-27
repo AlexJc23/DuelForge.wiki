@@ -2,7 +2,7 @@
 
 Welcome to the DuelForge wiki!
 
-Live URL: https://duelforge.onrender.com/
+Live URL: [DuelForge](https://duelforge.onrender.com/)
 
 Directory
 * Read Me: [readMe.md](https://github.com/AlexJc23/DuelForge/wiki/ReadMe.md)
