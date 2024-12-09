@@ -67,7 +67,8 @@ Creating a deck in DuelForge is an engaging and intuitive process. Users can eas
 ## Event Details 
 Event details in DuelForge go beyond just displaying key information—they seamlessly integrate Google AMP (Accelerated Mobile Pages) to provide users with a smooth, fast-loading experience. This integration ensures that the map, showing the event's location, loads instantly and is highly responsive, especially for mobile users. By leveraging Google AMP, we enhance the user experience, making it effortless for attendees to quickly view the event’s exact location on an interactive map without delays. With this feature, users can easily explore event details, navigate to locations, and stay informed in a seamless, user-friendly interface.
 
-<img width="1105" alt="Screenshot 2024-11-26 at 11 21 03 PM" src="https://github.com/user-attachments/assets/3d1a0db4-4893-4ce0-ac9e-adc2ac57970d">
+<img width="1102" alt="eventDf" src="https://github.com/user-attachments/assets/0b7e90fc-b6c0-4117-8d2b-51beba4c5464">
+
 
 <img width="819" alt="Screenshot 2024-11-26 at 11 25 30 PM" src="https://github.com/user-attachments/assets/7395fa7a-dd1a-42e2-81bc-bf7e39db63ce">
 
